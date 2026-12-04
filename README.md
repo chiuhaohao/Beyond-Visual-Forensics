@@ -117,6 +117,14 @@ python generate_counterfactuals.py \
   --num-images 50
 ```
 
+## Reproducibility Assets (Prompts and Local Model Configs)
+
+Complete prompt templates and local checkpoint configuration files for the benchmark and SAVC evaluations are provided in [`reproducibility/`](reproducibility/):
+
+- `reproducibility/prompts/`: complete prompt templates for benchmark image-only, benchmark image+metadata, SAVC Stage 0a shortcut orchestrator, SAVC Stage 0b counterfactual verification, and SAVC Stage 1 independent visual forensics.
+- `reproducibility/checkpoint_configs/`: recorded `config.json`, `generation_config.json`, and `preprocessor_config.json` files for all 12 local open-weight VLMs.
+- `reproducibility/local_checkpoint_manifest.csv`, `reproducibility/prompt_inventory.csv`, and `reproducibility/file_checksums.csv`: inventory and SHA-256 integrity records.
+
 ## Data Release
 
 Generated images are not redistributed to avoid ambiguity around derivative medical-image redistribution and source-dataset licensing. We release the retained image IDs, prompts, target labels, metadata variants, generation code, evaluation code, and results to support reproducibility.

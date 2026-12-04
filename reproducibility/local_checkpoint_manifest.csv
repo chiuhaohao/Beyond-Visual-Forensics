@@ -1,0 +1,13 @@
+model,recorded_checkpoint_name,recorded_checkpoint_path,config_json_sha256,backend,dtype,huggingface_commit,weight_shard_hash
+MedGemma-4B,medgemma-4b-it,/store01/yshi4/cchiu3/models/medgemma-4b-it,15bdae39652948a3764888cd2da78ac476614496afa23dbc5c5db2ba90aa87a1,medical_opensource_vlm_detector_v2,bfloat16,not recorded,not recorded
+MedGemma-27B,medgemma-27b-it,/groups/yshi4/cchiu3/ckpts/medgemma-27b-it,c81e0e4b771b2975127433494e126020518cdff76d5f73ef2fb015789d1cbf69,medical_opensource_vlm_detector_v2,bfloat16,not recorded,not recorded
+Lingshu-7B,Lingshu-7B,/groups/yshi4/cchiu3/ckpts/Lingshu-7B,c73e1f81f374d903872f2833f066b8cd081037d72f8c0f436d06fa7b7cc82ea5,medical_opensource_vlm_detector_v2,bfloat16,not recorded,not recorded
+Lingshu-32B,Lingshu-32B,/groups/yshi4/cchiu3/ckpts/Lingshu-32B,57495afda8338a0c258253984ff33c1634bcf6ac5709b0922763dc3968d5dc1e,medical_opensource_vlm_detector_v2,bfloat16,not recorded,not recorded
+HuatuoGPT-Vision-7B,HuatuoGPT-Vision-7B-Qwen2.5VL,/groups/yshi4/cchiu3/ckpts/HuatuoGPT-Vision-7B-Qwen2.5VL,68a63e535ab4b27d0c276eafdef4a2b3d7aab47bdcfe3fcefc5646d91e2f9928,medical_opensource_vlm_detector_v2,bfloat16,not recorded,not recorded
+Llama-3.2-11B,Llama-3.2-11B-Vision-Instruct,/groups/yshi4/cchiu3/ckpts/Llama-3.2-11B-Vision-Instruct,db708a72a246253fdf8aa3837a5f0b80ac1960692495ce05cb3101833128e845,medical_opensource_vlm_detector_v2,bfloat16,not recorded,not recorded
+InternVL-3.5-8B,InternVL3_5-8B-Instruct,/groups/yshi4/cchiu3/ckpts/InternVL3_5-8B-Instruct,b445bab5ff636ac2d5b4a1fb81006dd5acd6de4c5050c81d73eaf55bda283244,medical_opensource_vlm_detector_v2,bfloat16,not recorded,not recorded
+InternVL-3.5-14B,InternVL3_5-14B,/groups/yshi4/cchiu3/ckpts/InternVL3_5-14B,48ef521cc52788b8d1f15bd66c0ed11c26ee489524bbb8d19dbace3a0ec18d0b,medical_opensource_vlm_detector_v2,bfloat16,not recorded,not recorded
+Qwen3-VL-8B,Qwen3-VL-8B-Instruct,/groups/yshi4/cchiu3/ckpts/Qwen3-VL-8B-Instruct,5cd452860dc1e9c29dd71cc3cef7f39b338b7a40793f7a260655c2d3568f3661,medical_opensource_vlm_detector_v2,bfloat16,not recorded,not recorded
+Qwen3-VL-32B,Qwen3-VL-32B-Instruct,/groups/yshi4/cchiu3/ckpts/Qwen3-VL-32B-Instruct,d2dd0c60d01b9e195d9447c52da61c7302d28828524914c044d9c6e1b81d0427,medical_opensource_vlm_detector_v2,bfloat16,not recorded,not recorded
+FakeVLM,fakeVLM,/groups/yshi4/cchiu3/ckpts/fakeVLM,6b12aee26a8fe3c2ecefe7a0f97e280498a77d904fde10d7c694c2a9bff8f5bf,medical_FakeDetect_vlm_detector,float16,not recorded,not recorded
+FakeShield,DTE-FDM,/groups/yshi4/cchiu3/ckpts/DTE-FDM,5cdbe9b3aaf5e25ebc420be2bc0e41e2a8f79734a66f1dd7d8cd301937c11c8e,medical_FakeDetect_vlm_detector,float16,not recorded,not recorded

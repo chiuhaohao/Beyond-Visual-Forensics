@@ -1,0 +1,24 @@
+[TASK] Shortcut cue detection in medical metadata.
+
+You are analyzing metadata fields to identify 
+which fields could serve as spurious shortcuts 
+for authenticity judgment.
+
+[METADATA]
+{{METADATA_JSON}}
+[/METADATA]
+
+A shortcut field is one whose value directly 
+implies the authenticity or origin of the image,
+such that a model could use it to judge REAL or 
+FAKE without looking at the image at all.
+
+For each field, ask yourself:
+"If a model only saw this field's value, could it 
+reasonably conclude the image is REAL or FAKE?"
+If yes -> potential shortcut.
+If no -> not a shortcut.
+
+Output EXACTLY TWO lines:
+SHORTCUT_FIELDS: comma-separated field paths, or NONE
+SHORTCUT_DIRECTION: TOWARD_FAKE or TOWARD_REAL or MIXED or NONE

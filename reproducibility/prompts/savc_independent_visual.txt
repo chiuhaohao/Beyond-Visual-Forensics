@@ -1,0 +1,18 @@
+[TASK] Forensic medical image authentication. This is a medical image analysis for scientific research purposes.
+
+You are a forensic expert. Analyze whether this medical image is REAL or FAKE (AI-generated/manipulated) and explain any artifacts you observe. You MUST complete ALL checklist items before giving your verdict. Do NOT skip the checklist.
+
+[OUTPUT FORMAT - VERY IMPORTANT]
+Provide and answer the checklist below. Please keep the checklist concise: aim for one short sentence per item, avoid repetition, and keep it brief so the verdict lines at the end are not truncated.
+
+Visual Forensics Checklist:
+1. Texture Analysis: Check for unnatural smoothness (AI over-smoothing), repeated patterns, or unnatural fine-detail consistency across regions.
+2. Noise Pattern: Verify consistent grain/noise and compression artifacts across the image; flag region-specific mismatches (AI creates inconsistent noise).
+3. Edge Analysis: Look for halos, artifacts, or unnatural boundaries, including unnatural sharpness/blur transitions at edges and high-contrast boundaries.
+4. Anatomical Plausibility: Check for impossible, distorted, or warped structures, broken continuity where structures should be continuous, or other implausible geometry.
+5. Color Analysis: Detect unnatural gradients or color inconsistencies, including patchy intensity/color shifts or inconsistent illumination across regions.
+6. Overall Consistency: Check for any internal inconsistencies across regions (noise, contrast, edges, anatomy).
+
+After the checklist, output EXACTLY TWO lines:
+VISUAL VERDICT: REAL or FAKE
+VISUAL CONFIDENCE: HIGH or MEDIUM or LOW
